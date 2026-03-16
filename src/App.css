@@ -1,0 +1,163 @@
+/* 🌌 Global Styles */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1e1e2e, #2c2c38);
+  color: #fff;
+  text-align: center;
+}
+
+h1, h2 {
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+}
+
+button {
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  background: linear-gradient(to right, #ff8e53, #ff6b6b);
+  color: white;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+/* 🌟 Navbar */
+nav {
+  background: #2c2c38;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #ffcc80;
+  font-size: 18px;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #ffee58;
+}
+nav a:last-child {
+  color: #ffee58;
+}
+
+nav a:last-child:hover {
+  color: #ffee58;
+}
+
+
+/* 📊 Sorting Page */
+.array-bars {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 250px;
+  margin: 20px auto;
+  background: #2c2c38;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  width: 90%;
+}
+
+.array-bars div {
+  background: linear-gradient(to top, #42a5f5, #64b5f6);
+  margin: 2px;
+  border-radius: 4px;
+  transition: height 0.2s, background 0.3s;
+}
+
+.array-bars div:hover {
+  background: linear-gradient(to top, #ff6b6b, #ff8e53);
+  transform: scale(1.05);
+}
+
+/* 🕸 Graph Page */
+.grid {
+  display: grid;
+  margin: 20px auto;
+  gap: 2px;
+  justify-content: center;
+  align-items: center;    
+  min-height: 60vh;         
+}
+
+.cell {
+  width: 25px;
+  height: 25px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.cell.start {
+  background: #4caf50 !important;
+}
+.cell.end {
+  background: #f44336 !important;
+}
+.cell.visited {
+  background: #64b5f6 !important;
+}
+.cell.path {
+  background: #ffee58 !important;
+}
+.cell:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+/* 🎯 Quiz Page */
+.quiz-container {
+  background: #2c2c38;
+  margin: auto;
+  padding: 20px;
+  width: 60%;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.6);
+}
+
+.quiz-option {
+  display: block;
+  width: 80%;
+  margin: 10px auto;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #3a3a4d;
+  color: #fff;
+  transition: all 0.2s;
+}
+
+.quiz-option:hover {
+  background: #5c5c75;
+}
+
+.quiz-option.correct {
+  background: #66bb6a !important;
+}
+
+.quiz-option.wrong {
+  background: #e57373 !important;
+}
+
+.score-box {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffee58;
+}
